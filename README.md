@@ -1,8 +1,8 @@
 ![Titulo](/media/titular.png)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nisamov/">
-    <img src="/media/azul/linkedin.png" alt="linkedin" width="48%" />
+  <a href="https://gist.github.com/nisamov">
+    <img src="/media/azul/gists.png" alt="gists" width="48%" />
   </a>
   &nbsp;
   <a href="https://linuxcore.site/">
